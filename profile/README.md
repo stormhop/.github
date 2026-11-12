@@ -7,13 +7,15 @@
 
 # Kurlo
 
-**The open-source Postman alternative your AI agent can drive.**
+**The open-source API client with an agent inside.**
 
-No account. No paid plan. No telemetry. Collections live as YAML in your Git repo.
+Bring any model, Claude Code or Codex. No account, no paid plan, no telemetry. Collections live as YAML in your Git repo.
 
 <br>
 
 [![Download](https://img.shields.io/badge/Download-5865F2?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/stormhop/kurlo/releases/latest)
+&nbsp;
+[![Agent mode](https://img.shields.io/badge/Agent%20mode-2b2d31?style=for-the-badge)](https://kurlo.dev/agent/)
 &nbsp;
 [![MCP server](https://img.shields.io/badge/MCP%20server-2b2d31?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)](https://kurlo.dev/mcp/)
 &nbsp;
@@ -29,7 +31,7 @@ No account. No paid plan. No telemetry. Collections live as YAML in your Git rep
 
 <br>
 
-<img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/demo.gif" alt="Claude Code adds tests to a Kurlo collection over MCP, finds a pricing bug and fixes it, while the tests appear in Kurlo" width="860">
+<img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/agent-mode.gif" alt="The Kurlo agent reads a collection, runs the requests, and asks before adding tests to four of them" width="860">
 
 </div>
 
@@ -39,14 +41,28 @@ No account. No paid plan. No telemetry. Collections live as YAML in your Git rep
 <tr>
 <td width="50%" valign="top">
 
-#### 🧬 Lives in your repo
-Every request is a readable YAML file, reviewed in the same pull request as the API change. Secrets stay encrypted on your machine.
+#### ✨ An agent that asks first
+Ask in plain words and the agent runs requests, explains failures and writes tests, right inside Kurlo. Every change waits for your approval, and the model never sees your secrets.
 
 </td>
 <td width="50%" valign="top">
 
-#### 🤖 Your agent can press Send
-`kurlo mcp` lets Claude Code, Cursor and Codex run saved requests with their auth and tests, write new ones, and explain the last failure.
+#### 🤖 Any model, or the agent you already use
+Use your own model through OpenRouter, an API key, Ollama or LM Studio. Or connect Claude Code, Cursor and Codex over `kurlo mcp`.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 🧬 Lives in your repo
+Every request is a readable YAML file, reviewed in the same pull request as the API change. Secrets stay encrypted on your machine.
+
+</td>
+<td valign="top">
+
+#### 👥 Free for a team of any size
+No paid plan to grow into and no account to create. A team shares a workspace through any Git host.
 
 </td>
 </tr>
@@ -54,7 +70,7 @@ Every request is a readable YAML file, reviewed in the same pull request as the 
 <td valign="top">
 
 #### 📜 Postman scripts, unchanged
-Import Postman, Insomnia, Bruno, OpenAPI or HAR. `pm.test`, chai and `pm.sendRequest` run as they were written.
+Import Postman, Insomnia, Bruno, OpenAPI or HAR. `pm.test`, chai, `pm.sendRequest` and `require('lodash')` run as they were written.
 
 </td>
 <td valign="top">
@@ -74,7 +90,7 @@ Saved examples become a local mock server. `kurlo run` runs the same tests in CI
 <td valign="top">
 
 #### ⚡ Small and native
-Go and the system WebView instead of Electron: 22 MB on macOS, 11 MB on Linux. HTTP, GraphQL, gRPC, WebSocket, SSE and MCP.
+Go and the system WebView instead of Electron: 25 MB on macOS, 13 MB on Linux. HTTP, GraphQL, gRPC, WebSocket, SSE and MCP.
 
 </td>
 </tr>
@@ -82,7 +98,7 @@ Go and the system WebView instead of Electron: 22 MB on macOS, 11 MB on Linux. H
 
 ## Get started
 
-Download the app for macOS, Windows or Linux from the [latest release](https://github.com/stormhop/kurlo/releases/latest), or connect your AI agent with one command:
+Download the app for macOS, Windows or Linux from the [latest release](https://github.com/stormhop/kurlo/releases/latest) and open the Agent tab, or connect the agent you already use with one command:
 
 ```bash
 npx -y @kurlo/cli mcp install
