@@ -98,7 +98,7 @@ Saved examples become a local mock server. `kurlo run` runs the same tests in CI
 <td colspan="2" valign="top">
 
 #### ⚡ Small and native
-Go and the system WebView instead of Electron: about 27 MB on macOS, 16 MB on Windows and 14 MB on Linux.
+Go and the system WebView instead of Electron: about 30 MB on macOS, 18 MB on Windows and 16 MB on Linux.
 
 </td>
 </tr>
