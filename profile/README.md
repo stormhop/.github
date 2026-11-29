@@ -9,7 +9,7 @@
 
 **The open-source API client with an agent inside.**
 
-Bring any model, Claude Code or Codex. No account, no paid plan, no telemetry. Collections live as YAML in your Git repo.
+Bring any model, Claude Code or Codex. HTTP, GraphQL, gRPC streams, Kafka, MQTT, WebSocket, SSE and MCP in one app, with secrets from your own vault. No account, no paid plan, no telemetry. Collections live as YAML in your Git repo.
 
 <br>
 
@@ -69,28 +69,36 @@ No paid plan to grow into and no account to create. A team shares a workspace th
 <tr>
 <td valign="top">
 
-#### 📜 Postman scripts, unchanged
-Import Postman, Insomnia, Bruno, OpenAPI or HAR. `pm.test`, chai, `pm.sendRequest` and `require('lodash')` run as they were written.
+#### 🔌 Every protocol your services speak
+Produce and consume Kafka records, publish and subscribe over MQTT, send each message of a gRPC stream by hand and watch GraphQL subscriptions. AsyncAPI and WSDL imports turn into ready requests.
 
 </td>
 <td valign="top">
 
-#### 🌐 Sees CORS before your users do
-Send a request under a browser's CORS and CSP rules and get the error in Kurlo, not in production.
+#### 🔐 Secrets stay in your vault
+Link variables to Vault or OpenBao, 1Password, AWS, Google Cloud, Azure, Bitwarden, Doppler, Infisical or KeePassXC. Git keeps only the reference, and every teammate signs in with their own credentials.
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-#### 🧪 Mock it, test it, run it in CI
-Saved examples become a local mock server. `kurlo run` runs the same tests in CI with JSON and JUnit reports.
+#### 📜 Postman scripts, unchanged
+Import Postman, Insomnia, Bruno, OpenAPI or HAR. `pm.test`, chai, `pm.sendRequest` and `require('lodash')` run as they were written, and requests can run under a browser's CORS and CSP rules.
 
 </td>
 <td valign="top">
 
+#### 🧪 Mock it, test it, run it in CI
+Saved examples become a local mock server. `kurlo run` runs the same tests in CI with JSON and JUnit reports.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 #### ⚡ Small and native
-Go and the system WebView instead of Electron: 25 MB on macOS, 13 MB on Linux. HTTP, GraphQL, gRPC, WebSocket, SSE and MCP.
+Go and the system WebView instead of Electron: about 27 MB on macOS, 16 MB on Windows and 14 MB on Linux.
 
 </td>
 </tr>
