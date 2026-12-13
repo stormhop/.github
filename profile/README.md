@@ -1,11 +1,39 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/stormhop-mark.png" alt="Stormhop" width="88" height="88">
+
+# Stormhop
+
+**Local-first developer tools with an agent inside.**
+
+Desktop apps that run on your machine, keep your work in Git and let the agent you already use do the busywork. No account, no telemetry.
+
+<br>
+
+<table>
+<tr>
+<td align="center" width="260">
+<a href="#kurlo"><img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/profile-logo-light.png" alt="" width="48" height="48"></a><br>
+<a href="#kurlo"><b>Kurlo</b></a><br>
+<sub>API client</sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/profile-logo-dark.png">
   <img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/profile-logo-light.png" alt="Kurlo" width="104" height="104">
 </picture>
 
-# Kurlo
+## Kurlo
 
 **The open-source API client with an agent inside.**
 
@@ -104,7 +132,7 @@ Go and the system WebView instead of Electron: about 30 MB on macOS, 18 MB on Wi
 </tr>
 </table>
 
-## Get started
+### Get started
 
 Download the app for macOS, Windows or Linux from the [latest release](https://github.com/stormhop/kurlo/releases/latest) and open the Agent tab, or connect the agent you already use with one command:
 
@@ -112,7 +140,7 @@ Download the app for macOS, Windows or Linux from the [latest release](https://g
 npx -y @kurlo/cli mcp install
 ```
 
-## Contributing
+### Contributing
 
 Bug reports, ideas and pull requests are welcome in [stormhop/kurlo](https://github.com/stormhop/kurlo) — start with [CONTRIBUTING.md](https://github.com/stormhop/kurlo/blob/main/CONTRIBUTING.md) or open a [Discussion](https://github.com/stormhop/kurlo/discussions). Security issues go through [SECURITY.md](https://github.com/stormhop/kurlo/blob/main/SECURITY.md).
 
