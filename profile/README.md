@@ -16,20 +16,13 @@ Desktop apps that run on your machine, keep your work in Git and let the agent y
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/profile-logo-light.png" alt="Kurlo" width="48" height="48">
-
-### [Kurlo](https://github.com/stormhop/kurlo)
-**The open-source API client with an agent inside.**
-
-HTTP, GraphQL, gRPC streams, Kafka, MQTT, WebSocket, SSE and MCP in one app. Bring any model, Claude Code or Codex. Collections live as YAML in your Git repo, secrets stay in your vault.
-
-[Download](https://github.com/stormhop/kurlo/releases/latest) · [kurlo.dev](https://kurlo.dev) · [Docs](https://kurlo.dev/docs/getting-started/installation/)
-
-[![Release](https://img.shields.io/github/v/release/stormhop/kurlo?style=flat-square&color=5865F2&label=release)](https://github.com/stormhop/kurlo/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2b2d31?style=flat-square)](https://github.com/stormhop/kurlo/blob/main/LICENSE)
-
+<td width="88" align="center" valign="middle">
+<a href="https://github.com/stormhop/kurlo"><img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/profile-logo-light.png" alt="Kurlo" width="64" height="64"></a>
+</td>
+<td valign="middle">
+<a href="https://github.com/stormhop/kurlo"><b>Kurlo</b></a> &nbsp;·&nbsp; <sub>API client</sub><br>
+The open-source API client with an agent inside. HTTP, GraphQL, gRPC, Kafka, MQTT, WebSocket and MCP, with collections as YAML in your Git repo.<br>
+<sub><a href="https://github.com/stormhop/kurlo/releases/latest">Download</a> · <a href="https://kurlo.dev">kurlo.dev</a> · <a href="https://kurlo.dev/docs/getting-started/installation/">Docs</a></sub>
 </td>
 </tr>
 </table>
