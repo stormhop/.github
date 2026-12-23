@@ -25,6 +25,16 @@ The open-source API client with an agent inside. HTTP, GraphQL, gRPC, Kafka, MQT
 <sub><a href="https://github.com/stormhop/kurlo/releases/latest">Download</a> · <a href="https://kurlo.dev">kurlo.dev</a> · <a href="https://kurlo.dev/docs/getting-started/installation/">Docs</a></sub>
 </td>
 </tr>
+<tr>
+<td width="88" align="center" valign="middle">
+<a href="https://github.com/stormhop/soviff"><img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/soviff-logo.png" alt="Soviff" width="64" height="64"></a>
+</td>
+<td valign="middle">
+<a href="https://github.com/stormhop/soviff"><b>Soviff</b></a> &nbsp;·&nbsp; <sub>Agentic IDE</sub> &nbsp;·&nbsp; <sub><b>Beta</b></sub><br>
+Run Codex, Claude Code and Antigravity side by side in Git worktrees, review and edit every diff, then open the pull request from one window. macOS 15+, with Windows 11 in preview.<br>
+<sub><a href="https://github.com/stormhop/soviff#build-from-source">Build from source</a> · <a href="https://github.com/stormhop/soviff/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/stormhop/soviff/issues/new?template=bug_report.yml">Report a bug</a></sub>
+</td>
+</tr>
 </table>
 
 ## How we build
