@@ -32,7 +32,7 @@ The open-source API client with an agent inside. HTTP, GraphQL, gRPC, Kafka, MQT
 <td valign="middle">
 <a href="https://github.com/stormhop/soviff"><b>Soviff</b></a> &nbsp;·&nbsp; <sub>Agentic IDE</sub> &nbsp;·&nbsp; <sub><b>Beta</b></sub><br>
 Run Codex, Claude Code and Antigravity side by side in Git worktrees, review and edit every diff, then open the pull request from one window. macOS 15+, with Windows 11 in preview.<br>
-<sub><a href="https://github.com/stormhop/soviff#build-from-source">Build from source</a> · <a href="https://github.com/stormhop/soviff/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/stormhop/soviff/issues/new?template=bug_report.yml">Report a bug</a></sub>
+<sub><a href="https://github.com/stormhop/soviff/releases/latest">Download</a> · <a href="https://github.com/stormhop/soviff/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/stormhop/soviff/issues/new?template=bug_report.yml">Report a bug</a></sub>
 </td>
 </tr>
 </table>
