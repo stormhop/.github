@@ -21,7 +21,7 @@ Desktop apps that run on your machine, keep your work in Git and let the agent y
 </td>
 <td valign="middle">
 <a href="https://github.com/stormhop/kurlo"><b>Kurlo</b></a> &nbsp;·&nbsp; <sub>API client</sub><br>
-The open-source API client with an agent inside. HTTP, GraphQL, gRPC, Kafka, MQTT, WebSocket and MCP, with collections as YAML in your Git repo.<br>
+The fast, free, open-source API client. HTTP, GraphQL, gRPC, Kafka, NATS, RabbitMQ and MQTT, with collections as YAML in your Git repo.<br>
 <sub><a href="https://github.com/stormhop/kurlo/releases/latest">Download</a> · <a href="https://kurlo.dev">kurlo.dev</a> · <a href="https://kurlo.dev/docs/getting-started/installation/">Docs</a></sub>
 </td>
 </tr>
