@@ -27,12 +27,12 @@ The fast, free, open-source API client. HTTP, GraphQL, gRPC, Kafka, NATS, Rabbit
 </tr>
 <tr>
 <td width="88" align="center" valign="middle">
-<a href="https://github.com/stormhop/soviff"><img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/soviff-logo.png" alt="Soviff" width="64" height="64"></a>
+<a href="https://github.com/stormhop/tovvu"><img src="https://raw.githubusercontent.com/stormhop/.github/main/profile/assets/tovvu-logo.png" alt="Tovvu" width="64" height="64"></a>
 </td>
 <td valign="middle">
-<a href="https://github.com/stormhop/soviff"><b>Soviff</b></a> &nbsp;·&nbsp; <sub>Agentic IDE</sub> &nbsp;·&nbsp; <sub><b>Beta</b></sub><br>
+<a href="https://github.com/stormhop/tovvu"><b>Tovvu</b></a> &nbsp;·&nbsp; <sub>Agentic IDE</sub> &nbsp;·&nbsp; <sub><b>Beta</b></sub><br>
 Run Codex, Claude Code and Antigravity side by side in Git worktrees, review and edit every diff, then open the pull request from one window. macOS 15+, with Windows 11 in preview.<br>
-<sub><a href="https://github.com/stormhop/soviff/releases/latest">Download</a> · <a href="https://github.com/stormhop/soviff/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/stormhop/soviff/issues/new?template=bug_report.yml">Report a bug</a></sub>
+<sub><a href="https://github.com/stormhop/tovvu/releases">Releases</a> · <a href="https://github.com/stormhop/tovvu/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/stormhop/tovvu/issues/new?template=bug_report.yml">Report a bug</a></sub>
 </td>
 </tr>
 </table>
